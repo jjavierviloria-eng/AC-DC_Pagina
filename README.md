@@ -1,10 +1,10 @@
 # AC-DC_Pagina
-Documentation — Fusion Gourmet Landing Page
+**Documentation — AC/DC**
 Project Overview
 
-This project is a modern responsive landing page created for Fusion Gourmet Gastronomic Festival, designed to showcase premium culinary experiences through elegant UI design, animations, and responsive layouts.
+This project is a modern responsive landing page created for AC/DC Festival, designed to showcase concert experiences through elegant UI design, animations, and responsive layouts.
 
-Technologies Used
+**Technologies Used**
 HTML5
 CSS3
 Flexbox
@@ -16,26 +16,26 @@ Responsive Design
 Structure
 Header
 
-Purpose:
+**Purpose:**
 
 Fixed navigation bar
 Smooth scroll navigation
 Mobile hamburger menu
 
-Technologies:
+**Technologies:**
 
 Flexbox
 Position fixed
 Transition effects
 Hero Section
 
-Purpose:
+**Purpose:**
 
 Main visual impact
 Festival branding
 Call To Action button
 
-Features:
+**Features:**
 
 Fullscreen hero image
 Overlay gradients
@@ -43,31 +43,31 @@ Fade-up animation
 Pulse CTA animation
 About Section
 
-Purpose:
+**Purpose:**
 
 Explain festival concept
 
-Technologies:
+**Technologies:**
 
 CSS Grid (2 columns)
 Responsive stacking
 Styled typography
 Events Table
 
-Purpose:
+**Purpose:**
 
 Display event schedule
 
-Features:
+**Features:**
 
 Scrollable on mobile
 Hover highlight effects
 CTA purchase button
 Members Section
 
-Purpose:
+**Purpose:**
 
-Showcase chefs
+Showcase Members
 
 Technologies:
 
@@ -76,40 +76,40 @@ Hover zoom effect
 Card animation
 Multimedia Gallery
 
-Purpose:
+**Purpose:**
 
 Showcase photos/videos
 
-Features:
+**Features:**
 
 Asymmetric grid
 Hover overlay
 Video play button effect
 Sponsors
 
-Purpose:
+**Purpose:**
 
 Brand partnerships
 
-Technologies:
+**Technologies:**
 
 Flexbox
 Responsive wrapping
 Footer
 
-Purpose:
+**Purpose:**
 
 Navigation links
 Social links
 Contact information
 
-Technologies:
+**Technologies:**
 
 CSS Grid
 Responsive collapse
 Responsive Design
 
-Breakpoints:
+**Breakpoints:**
 
 Desktop → 1440px+
 Tablet → 1024px
