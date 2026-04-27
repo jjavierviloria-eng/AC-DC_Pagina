@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AC𐓷DC — Festival Rock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style(3).css"/> 
+  <link rel="icon" type="image/jpg" href="imagenes/images.png">
+</head>
+<body>
+
+  <!-- ════════════════════════════════
+       HEADER  —  <header> + <nav>
+       Flexbox: logo ← → links
+  ════════════════════════════════ -->
+  <header class="header" id="top">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <div class="logo">
+        <span class="logo-mid">AC𐓷DC</span>
+      </div>
+
+      <!-- Hamburger móvil -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Navegación -->
+      <nav class="nav" id="nav">
+        <a href="#events"    class="nav-link">Events</a>
+        <a href="#members"    class="nav-link">Members</a>
+        <a href="#gallery"  class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ════════════════════════════════
+         HERO  —  <section>
+         Imagen: img-salmon.jpg (fondo)
+    ════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <img src="imagenes/198706.jpg" alt="Plato de alta cocina" class="hero-bg"/>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p  class="hero-eyebrow animate-up">15 · 20 · 25 · 30 September — Colombia</p>
+        <h1 class="hero-title animate-up delay-1">
+          FOR THOSE ABOUT TO ROCK<br>
+          <em>— PWR 𐓷 UP TOUR —</em>
+        </h1>
+        <a href="#events" class="btn-reservar animate-up delay-2">RESERVE TICKET</a>
+      </div>
+
+    </section>
+
+    <!-- ════════════════════════════════
+         Tabla HTML completa 
+    ════════════════════════════════ -->
+    <section class="sec-catas" id="events">
+      <div class="container">
+        <div class="sec-label">Programming</div>
+        <h2 class="sec-title">Event Schedule</h2>
+
+        <div class="table-wrap">
+          <table class="catas-table">
+            <thead>
+              <tr>
+                <th>Hour</th>
+                <th>Locality</th>
+                <th>Day</th>
+                <th>Tickets</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-anim">
+                <td class="td-hora">17:00</td>
+                <td>
+                  <div class="members-cell">
+                    <strong> Bogota - Movistar Arena</strong>
+                    <span>Dg. 61c #26-35</span>
+                  </div>
+                </td>
+                <td>September 15</td>
+                <td><a href="#" class="btn-comprar">BUY NOW!</a></td>
+              </tr>
+              <tr class="row-anim">
+                <td class="td-hora">16:30</td>
+                <td>
+                  <div class="members-cell">
+                    <strong>Medellin - Atanasio Girardot </strong>
+                    <span>Cra. 74 #48-010</span>
+                  </div>
+                </td>
+                <td>September 20</td>
+                <td><a href="#" class="btn-comprar">BUY NOW!</a></td>
+              </tr>
+              <tr class="row-anim">
+                <td class="td-hora">16:00</td>
+                <td>
+                  <div class="members-cell">
+                    <strong>Cartagena - Estadio Jaime Morón León</strong>
+                    <span>Cl 30-23B</span>
+                  </div>
+                </td>
+                <td>September 25</td>
+                <td><a href="#" class="btn-comprar">BUY NOW!</a></td>
+              </tr>
+              <tr class="row-anim">
+                <td class="td-hora">17:30</td>
+                <td>
+                  <div class="members-cell">
+                    <strong>Barranquilla - Estadio Metropolitano</strong>
+                    <span>Cl 46 #1 Sur-45</span>
+                  </div>
+                </td>
+                <td>September 30</td>
+                <td><a href="#" class="btn-comprar">BUY NOW!</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         ABOUT  —  <section>
+         Lista <ul><li>
+    ════════════════════════════════ -->
+    <section class="sec-about" id="about">
+      <div class="container about-grid">
+
+        <div class="about-img-col">
+          <img src="imagenes/ac-dc-1600-x-1200-wallpaper-ro5wu60lljdn7qq9.jpg"/>
+        </div>
+
+        <!-- Texto -->
+        <div class="about-text-col">
+          <div class="sec-label">History of The Festival</div>
+          <h2 class="sec-title">About the Festival</h2>
+          <p class="about-intro">
+            The AC/DC PWR/UP Tour 2026 marks the band's historic return to large stadiums, featuring one of their biggest stage productions yet, with over 300 tons of steel and state-of-the-art sound. The tour is known for its high-energy performance, featuring classic hits and songs from the Power Up album.
+          </p>
+
+          <p class="about-sub"><em>Festival Philosophy</em></p>
+
+          <!-- Lista semántica -->
+          <ul class="filosofia-list">
+            <li><span class="li-icon">◆</span> Tribute</li>
+            <li><span class="li-icon">◆</span> Survival and The Unchanging</li>
+            <li><span class="li-icon">◆</span> Energy of Pure Rock.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         CHEFS  —  <section> <article>
+         Grid 3 columnas
+    ════════════════════════════════ -->
+    <section class="sec-chefs" id="members">
+      <div class="container">
+        <div class="sec-label light">Protagonists</div>
+        <h2 class="sec-title light">Band Members</h2>
+        <p class="sec-desc light">Masters redefining flavor’s limits.</p>
+
+        <div class="chefs-grid">
+
+          <article class="chef-card row-anim">
+            <div class="chef-photo">
+              <img src="imagenes/licensed-image.jpeg" alt="Angus Young live"/>
+            </div>
+            <div class="chef-body">
+              <div class="chef-tag">Lead Guitarist</div>
+              <h3>Angus Young</h3>
+              <p>Lead guitarist and co-founder of AC/DC, known for his electrifying stage presence, signature schoolboy outfit, and high-energy guitar solos that define the band’s sound.</p>
+            </div>
+          </article>
+
+          <article class="chef-card row-anim">
+            <div class="chef-photo">
+              <img src="imagenes/ac-dc-brian-johnson2-e1461073798903.webp" alt="Brian Johson live"/>
+            </div>
+            <div class="chef-body">
+              <div class="chef-tag">Lead Vocalist</div>
+              <h3>Brian Johnson</h3>
+              <p>Lead vocalist since 1980, recognized for his powerful, raspy voice and commanding performance style that brought a new era to the band.</p>
+            </div>
+          </article>
+
+          <article class="chef-card row-anim">
+            <div class="chef-photo">
+              <img src="imagenes/yhYWUjAYSc_600x600__2.jpg" alt="Stevie Young live"/>
+            </div>
+            <div class="chef-body">
+              <div class="chef-tag">Rhythm Guitarist</div>
+              <h3>Stevie Young</h3>
+              <p>Rhythm guitarist who joined the band in 2014, providing the steady, driving riffs that support AC/DC’s classic hard rock groove. </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         MULTIMEDIA  —  <section>
+    ════════════════════════════════ -->
+    <section class="sec-media" id="gallery">
+      <div class="container">
+        <div class="sec-label">Visual</div>
+        <h2 class="sec-title">Multimedia</h2>
+
+        <div class="media-grid">
+
+          <!-- Grande izquierda (span 2 filas) -->
+          <div class="media-item media-tall row-anim">
+            <img src="imagenes/81TknLc19dL._AC_UF894,1000_QL80_.jpg" alt="Plato de salmón"/>
+            <div class="media-hover"><span>Alta Cocina</span></div>
+          </div>
+
+          <!-- Top center -->
+          <div class="media-item row-anim">
+            <img src="imagenes/ac-dc.jpg" alt="Postre de vanguardia"/>
+            <div class="media-hover"><span>Postres</span></div>
+          </div>
+
+          <!-- Top right -->
+          <div class="media-item row-anim">
+            <img src="imagenes/acdc-1200x675.webp" alt="Plato negro elegante"/>
+            <div class="media-hover"><span>Presentación</span></div>
+          </div>
+
+          <!-- Bottom center -->
+          <div class="media-item row-anim">
+            <img src="imagenes/images.jpeg" alt="Ingredientes frescos"/>
+            <div class="media-hover"><span>Ingredientes</span></div>
+          </div>
+
+          <!-- Video simulado — bottom right -->
+          <div class="media-item media-video row-anim">
+            <img src="imagenes/maxresdefault.jpg" alt="Chef en vivo" class="video-bg"/>
+            <div class="play-wrap">
+              <div class="play-btn">▶</div>
+            </div>
+            <div class="media-hover"><span>Highlights 2024</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         PATROCINADORES  —  <ul><li>
+    ════════════════════════════════ -->
+    <section class="sec-sponsors">
+      <div class="container">
+        <p class="sponsors-label">Patrocinadores principales</p>
+        <ul class="sponsors-list">
+          <li>Levi's</li>
+          <li>Nike</li>
+          <li>Gibson</li>
+          <li>Columbia Records &amp; Millau</li>
+          <li>Atlantic Records</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════
+       FOOTER  —  <footer> <ul><li>
+  ════════════════════════════════ -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <div class="logo logo-sm">
+          <span class="logo-mid">AC𐓷DC</span>
+        </div>
+        <p>elebrating legendary rock and unforgettable live experiences.</p>
+
+        <ul class="social-list">
+          <li><a href="#" aria-label="Instagram">📷 Instagram</a></li>
+          <li><a href="#" aria-label="Facebook">👥 Facebook</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Events</h4>
+        <ul class="footer-nav">
+          <li><a href="#events">Concerts and Schedules</a></li>
+          <li><a href="#members">Members</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Festival</h4>
+        <ul class="footer-nav">
+          <li><a href="#about">About the Festival</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Sponsors</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-nav">
+          <li>📍 Bogotá, Colombia</li>
+          <li>✉ hi@AC/DCTOUR.co</li>
+          <li>📞 +57 601 234 5678</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fusión Gourmet Festival · Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    /* ── Hamburger ── */
+    const ham = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    ham.addEventListener('click', () => {
+      nav.classList.toggle('nav-open');
+      ham.classList.toggle('active');
+    });
+    document.querySelectorAll('.nav-link').forEach(l =>
+      l.addEventListener('click', () => {
+        nav.classList.remove('nav-open');
+        ham.classList.remove('active');
+      })
+    );
+
+    /* ── Header scroll ── */
+    window.addEventListener('scroll', () => {
+      document.querySelector('.header').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    /* ── Animación al scroll (IntersectionObserver) ── */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.row-anim').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
